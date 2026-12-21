@@ -11,7 +11,7 @@ export default function Home() {
 
   // Nav links arrive as /#section, including from project pages
   useEffect(() => {
-    document.title = "Zahra Elair | AI Software Engineer";
+    document.title = "Zahra Elair | Full Stack & AI Software Engineer";
     if (location.hash) {
       document.querySelector(location.hash)?.scrollIntoView();
     }
