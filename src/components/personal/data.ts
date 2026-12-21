@@ -8,10 +8,11 @@ import foodChainTrackerImg from '../../assets/projects/food supply chain tracker
 import decentralizedSocialMediaImg from '../../assets/projects/Decentralized Social Media Platform.png';
 import postQuantumMedicalImg from '../../assets/projects/Post-Quantum Secure Medical Platform.png';
 import cadenceImg from '../../assets/projects/Cadence.jpg';
+import lifecycleAutomationImg from '../../assets/projects/Project Lifecycle Automation.webp';
 
 export const personalInfo: PersonalInfo = {
   name: "Zahra Elair",
-  title: "AI Software Engineer",
+  title: "Full Stack & AI Software Engineer",
   availability: {
     short: "Relocating to Paris in July 2027 · Open to remote and Paris-based roles",
     long: "I'm based in Tunis and relocating to Paris in July 2027, with the right to work in France. I'm open to remote roles now and Paris-based roles from then.",
@@ -24,7 +25,7 @@ export const personalInfo: PersonalInfo = {
     linkedin: "https://www.linkedin.com/in/Zahra-Elair/",
     github: "https://github.com/Zahra-Elair"
   },
-  summary: "AI Software Engineer with 2+ years of experience building end-to-end AI-powered applications, combining LLMs, RAG, Graph-RAG, AI agents, backend services, and modern web interfaces. Experienced in turning complex business and regulatory requirements into usable software products, from data and knowledge modeling to AI workflows, APIs, frontend experiences, and deployment. Hands-on experience across AI, full-stack engineering, and blockchain technologies."
+  summary: "Full Stack & AI Software Engineer with 3 years of experience building end-to-end AI-powered applications, combining LLMs, RAG, Graph-RAG, AI agents, backend services, and modern web interfaces. Experienced in turning complex business and regulatory requirements into usable software products, from data and knowledge modeling to AI workflows, APIs, frontend experiences, and deployment. Hands-on experience across AI, full-stack engineering, and blockchain technologies."
 };
 
 export const experiences = [
@@ -33,6 +34,7 @@ export const experiences = [
     company: "Talan · Tunis, Tunisia",
     period: "September 2024 - Present",
     description: [
+      "Designing and building a project lifecycle automation platform where orchestrated AI agents (BMAD method, skills, Claude Agent SDK) produce specifications, user stories, code, and tests, with a Java / Spring Boot backend and an Angular frontend, deployed with Docker.",
       "Led the technical design and product development of an AI-powered DORA compliance platform, translating regulatory and business requirements into automated compliance workflows.",
       "Built AI workflows combining LLMs, RAG, Graph-RAG, embeddings, knowledge graphs, and AI agents for regulatory document analysis, intelligent search, risk analysis, and data querying.",
       "Developed an AI-powered SQL agent with Python and Node.js that interacts with SQL databases to fetch, update, and manage data.",
@@ -87,6 +89,18 @@ export const languages = [
 ];
 
 export const projects: Project[] = [
+  {
+    title: 'AI Agents for Project Lifecycle Automation',
+    featured: true,
+    description: 'A multi-agent platform that takes a request from triage to a reviewed merge request: specialized BMAD agents clarify, design, slice, build, verify, and integrate the work, with human checkpoints at key steps and automatic retry and replanning on failure. Every stage reads a shared project knowledge base, and a Toolsmith agent builds and publishes new skills when it detects a capability gap. Built on the Claude Agent SDK, with a Java / Spring Boot backend and an Angular frontend.',
+    image: lifecycleAutomationImg,
+    imageFit: 'contain',
+    tech: ['Claude Agent SDK', 'BMAD', 'AI Agents', 'Java', 'Spring Boot', 'Angular', 'TypeScript', 'Docker'],
+    demo: '',
+    github: '',
+    metrics: 'December 2026 · In progress at Talan',
+    domains: ['AI', 'Dev']
+  },
   {
     title: 'Cadence - AI Calendar Assistant',
     featured: true,

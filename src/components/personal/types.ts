@@ -28,6 +28,8 @@ export interface Project {
   title: string;
   description: string;
   image: string;
+  /** 'contain' shows the whole image (e.g. a diagram) instead of cropping it */
+  imageFit?: 'cover' | 'contain';
   tech: string[];
   demo: string;
   video?: string;

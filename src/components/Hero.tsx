@@ -2,7 +2,7 @@ import { ArrowRight, FileText, Github, Linkedin } from "lucide-react";
 import { personalInfo } from "./personal/data";
 
 const stats = [
-  { value: "2+", label: "years building AI-powered applications" },
+  { value: "3", label: "years building AI-powered applications" },
   { value: "1,000+", label: "users on Tunispeak, my AI translation platform" },
   { value: "20+", label: "interns mentored across AI and software projects" },
 ];
@@ -22,9 +22,11 @@ export default function Hero() {
         {personalInfo.name}
       </h1>
       <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted sm:text-xl">
-        With 2+ years of experience, I build end-to-end AI-powered
-        applications, from knowledge modeling and LLM workflows with RAG,
-        Graph-RAG, and agents to the APIs and interfaces people actually use.
+        I design and build AI-powered applications end to end: multi-agent
+        systems, LLM workflows with RAG and Graph-RAG, and the APIs and
+        interfaces around them. Over 3 years, I've shipped for regulated
+        finance and startups, from a DORA compliance platform to AI agents
+        that automate the whole software delivery cycle.
       </p>
       <p className="mt-6 inline-flex items-start gap-3 rounded-md border border-line bg-surface px-4 py-2 text-sm">
         <span className="mt-[0.45em] h-2 w-2 shrink-0 rounded-full bg-accent" />

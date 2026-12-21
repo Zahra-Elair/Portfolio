@@ -8,6 +8,8 @@ const skills = [
       "RAG",
       "Graph-RAG",
       "AI Agents",
+      "Claude Agent SDK",
+      "BMAD",
       "Fine-tuning",
       "LangChain",
       "Hugging Face Transformers",
@@ -24,6 +26,7 @@ const skills = [
     items: [
       "React.js",
       "Next.js",
+      "Angular",
       "Tailwind CSS",
       "TanStack React Router",
       "Framer Motion",
@@ -33,6 +36,7 @@ const skills = [
     category: "Backend & Data",
     items: [
       "FastAPI",
+      "Spring Boot",
       "Node.js",
       "REST APIs",
       "Supabase",

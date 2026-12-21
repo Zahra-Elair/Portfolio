@@ -30,7 +30,11 @@ function FeaturedProject({
       src={project.image}
       alt={`${project.title} preview`}
       loading="lazy"
-      className="aspect-[16/10] w-full object-cover"
+      className={
+        project.imageFit === "contain"
+          ? "w-full bg-white"
+          : "aspect-[16/10] w-full object-cover"
+      }
     />
   );
 
