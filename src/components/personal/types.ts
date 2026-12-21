@@ -9,7 +9,7 @@ export interface ContactInfo {
 export interface PersonalInfo {
   name: string;
   title: string;
-  resume: string;
+  resume: { en: string; fr: string };
   availability: { short: string; long: string };
   contact: ContactInfo;
   summary: string;

@@ -41,15 +41,31 @@ export default function Hero() {
           View projects
           <ArrowRight className="h-4 w-4" />
         </a>
-        <a
-          href={personalInfo.resume}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="inline-flex items-center gap-2 rounded-md border border-line bg-surface px-5 py-3 text-sm font-medium transition-colors hover:border-ink"
-        >
-          <FileText className="h-4 w-4" />
-          View resume
-        </a>
+        <div className="inline-flex items-stretch overflow-hidden rounded-md border border-line bg-surface text-sm font-medium">
+          <span className="inline-flex items-center gap-2 px-4 py-3">
+            <FileText className="h-4 w-4" />
+            Resume
+          </span>
+          <a
+            href={personalInfo.resume.en}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center border-l border-line px-4 transition-colors hover:bg-accent hover:text-accent-fg"
+            aria-label="View resume in English"
+          >
+            EN
+          </a>
+          <a
+            href={personalInfo.resume.fr}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center border-l border-line px-4 transition-colors hover:bg-accent hover:text-accent-fg"
+            aria-label="Voir le CV en français"
+            lang="fr"
+          >
+            FR
+          </a>
+        </div>
         <div className="flex items-center gap-1 sm:ml-2">
           <SocialLink href={contact.github} icon={<Github />} label="GitHub" />
           <SocialLink

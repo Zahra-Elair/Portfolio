@@ -17,7 +17,10 @@ export const personalInfo: PersonalInfo = {
     short: "Relocating to Paris in July 2027 · Open to remote and Paris-based roles",
     long: "I'm based in Tunis and relocating to Paris in July 2027, with the right to work in France. I'm open to remote roles now and Paris-based roles from then.",
   },
-  resume: "https://drive.google.com/file/d/1F5o3kotgnQt7DKsgBdRM0IfE-YfE4LOr/view",
+  resume: {
+    en: "https://drive.google.com/file/d/1Tw72PWT00lBjhog1L15LGsJz_lj34tEw/view",
+    fr: "https://drive.google.com/file/d/1fd9O6Ga2nsHGztoeukWi6f-lp6g1IRv1/view",
+  },
   contact: {
     email: "zahraelair17@gmail.com",
     phone: "(+216) 50 38 90 34",
